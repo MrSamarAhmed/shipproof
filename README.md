@@ -6,6 +6,8 @@ The product exists for the gap between "the agent says it is done" and "there is
 
 This is a proof of concept, not a hosted service.
 
+AI coding agents wrote most of this project's implementation.
+
 ## What it does
 
 - Opens on a fictional **Authentication** project with a clearly labeled synthetic completion claim — **"All three authentication requirements are complete."** — three requirements, and no evidence loaded. The claim audit is **CANNOT VERIFY** and all three requirements are UNVERIFIED.
